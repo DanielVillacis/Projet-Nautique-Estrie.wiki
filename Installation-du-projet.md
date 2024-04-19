@@ -50,7 +50,7 @@ Rouler la commande `C:> flutter doctor` dans un command prompt. S'assurer qu'il 
 # Installer l'application
 Cloner le projet dans Github.
 Dans Visual Studio Code, lancer Flutter: New project, dans le Command Palette. Choisir le dossier cloné de Github.
-Dans le terminal de Visual Studio code, lancer la commande `flutter pub get`, puis `Flutter run`. Dans la fenêtre de dialogue Select a device to use, choisir l'émulateur que vous avez configuré précedemment
+Dans le terminal de Visual Studio code, lancer la commande cd `.\passeport_nautique_estrie\`, puis `flutter pub get`, e finalment `Flutter run`. Dans la fenêtre de dialogue Select a device to use, choisir l'émulateur que vous avez configuré précedemment
 
 
 
