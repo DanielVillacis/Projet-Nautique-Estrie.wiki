@@ -1,4 +1,4 @@
-# Installation
+# Préparation de l'environnement
 ## Requis technique
 Pour installer cet application, voici les requis pour Windows:
 CPU avec 4 Coeurs.
@@ -44,6 +44,15 @@ Dans le dialogue de Deice Manager, cliquer sur Run.
 Lancer un Command Promt, en tant qu'administrateur
 Lancer cette commande
 `C:> flutter doctor --android-licenses`
+puis accepter la license.
+## Rouler Flutter doctor.
+Rouler la commande `C:> flutter doctor` dans un command prompt. S'assurer qu'il y a aucune erreur, sauf pour Chrome et Visual Studio. S'il y a des erreurs, rouler la commande `C:> flutter doctor -v` et faire les oppérations proposés
+# Installer l'application
+Cloner le projet dans Github.
+Dans Visual Studio Code, lancer Flutter: New project, dans le Command Palette. Choisir le dossier cloné de Github.
+Dans le terminal de Visual Studio code, lancer la commande `flutter pub get`, puis `Flutter run`. Dans la fenêtre de dialogue Select a device to use, choisir l'émulateur que vous avez configuré précedemment
+
+
 
 
 
