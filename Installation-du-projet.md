@@ -1,18 +1,10 @@
 # Installation
 Pour installer cet application, voici les requis pour Windows:
-<html>
-<body>
-<!--StartFragment-->
-Requirement | Minimum | Recommended
--- | -- | --
-x86_64 CPU Cores | 4 | 8
-Memory in GB | 8 | 16
-Display resolution in pixels | WXGA (1366 x 768) | FHD (1920 x 1080)
-Free disk space in GB | 11.0 | 60.0
+CPU avec 4 Coeurs.
+8Gb de mémoire vive
+20Gb d'espace disponible
 
-<!--EndFragment-->
-</body>
-</html>
+
 Vous devez aussi 
 ## Installation de Flutter
 ### Installer Android Studio
