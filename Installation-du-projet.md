@@ -5,6 +5,8 @@ CPU avec 4 Coeurs.
 8Gb de mémoire vive
 20Gb d'espace disponible
 Avoir activé VM acceleration
+### Ajout des clés SHA de votre machine pour l'authentification.
+Si vous désirez lancer l'application à partir de votre ordinateur, vous devez donner les clés SHA1 à l'administrateur de Firebase. Sinon vous le pourrez pas vous authentifier rendu sur l'application. Vous devez donc lancer la commande `keytool -list -alias androiddebugkey -keystore %USERPROFILE%\.android\debug.keystore` dans un command prompt et suivre les informations. La clé SHA1 devra être ensuite communiqué a un administrateur du Firebase du projet.
 ## Installation de Flutter
 L'application a été développé pour iOS et Android, mais seulement Android a été testé. Pour rouler l'application sur Android, il faut Android Studio installé sur la machine.
 ### Installer Android Studio
